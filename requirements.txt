@@ -1,0 +1,3 @@
+discord.py==2.3.2
+discord.py-self==2.3.2
+aiohttp==3.9.1
